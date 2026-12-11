@@ -24,7 +24,7 @@ OPTION produces additional programming characters:
 +=
 ===-->
 <!--Created by Ukelele version 2.2.4 on 2013-02-20 at 00:44 (EST)-->
-<keyboard group="126" id="8192" name="Workman-Custom" maxout="3">
+<keyboard group="126" id="-8192" name="Workman-Custom" maxout="3">
     <layouts>
         <layout first="0" last="17" modifiers="f4" mapSet="16c"/>
         <layout first="18" last="18" modifiers="f4" mapSet="994"/>
